@@ -1,0 +1,309 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WOWNDIOKA — Rise of AnuviZ</title>
+  <meta name="description" content="WOWNDIOKA Rise of AnuviZ — servidor privado Wrath of the Lich King 3.3.5. Jugá gratis, progresá y conseguí todo jugando.">
+  <meta name="theme-color" content="#0b0f14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" data-tab="inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">W</span>
+      <span class="brand-text">
+        <span class="brand-name">WOWNDIOKA</span>
+        <span class="brand-sub">Rise of AnuviZ <em>· Wrath of the Lich King 3.3.5</em></span>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Principal">
+      <a href="#inicio" data-tab="inicio" class="nav-link active">Inicio</a>
+      <a href="#registro" data-tab="registro" class="nav-link">Crear cuenta</a>
+      <a href="#descargar" data-tab="descargar" class="nav-link">Descargar / Cómo jugar</a>
+      <a href="#online" data-tab="online" class="nav-link">Quién está conectado</a>
+      <a href="#rankings" data-tab="rankings" class="nav-link">Rankings</a>
+      <a href="#addons" data-tab="addons" class="nav-link">Addons</a>
+      <a href="#otros" data-tab="otros" class="nav-link">Otros juegos</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HERO / INICIO -->
+    <section id="inicio" class="panel active" data-panel="inicio">
+      <div class="hero">
+        <p class="eyebrow">Servidor privado World of Warcraft</p>
+        <h1 class="hero-title"><span class="gold">WOWNDIOKA</span><small>Rise of AnuviZ</small></h1>
+        <p class="hero-lead">Azeroth como te gusta: <strong>divertido, estable y justo</strong>. Progresá, farmeá y desbloqueá todo <strong>jugando</strong>. Acá no se compra poder.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#descargar" data-tab="descargar">Jugar ahora</a>
+          <a class="btn btn-ghost" href="#registro" data-tab="registro">Crear cuenta</a>
+          <a class="btn btn-ghost" href="https://discord.gg/mQQAvdsE37" target="_blank" rel="noopener">Discord</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-k">Expansión</span><span class="stat-v">WotLK 3.3.5</span></div>
+          <div class="stat"><span class="stat-k">XP</span><span class="stat-v">Kills x1 · Misiones x2</span></div>
+          <div class="stat"><span class="stat-k">Modelo</span><span class="stat-v">Sin pay-to-win</span></div>
+          <div class="stat"><span class="stat-k">Realmlist</span><span class="stat-v"><code id="realmCode">181.122.183.191</code></span></div>
+        </div>
+      </div>
+
+      <div class="grid features">
+        <article class="card">
+          <div class="card-icon">⚔️</div>
+          <h3>Jugar de verdad</h3>
+          <p>Leveo, dungeons y raids de Northrend, PvP y PvE. El progreso se gana en juego, no con la billetera.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🧬</div>
+          <h3>Razas y contenido custom</h3>
+          <p>Además de lo clásico, el reino trae razas y detalles propios para que la aventura se sienta fresca.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🤖</div>
+          <h3>NPCBots</h3>
+          <p>¿Querés armar grupo a cualquier hora? Los bots te acompañan para levear y correr instancias.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🪙</div>
+          <h3>Tienda por tokens (solo jugando)</h3>
+          <p>Hay tienda y cosméticos/utilidades que se pagan con <strong>tokens</strong>. Los tokens se consiguen <strong>jugando</strong>: nada se compra con plata real.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Estable y cercano</h3>
+          <p>Launcher propio, actualizaciones automáticas y comunidad en Discord. Entrás, parcheás y jugás.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎉</div>
+          <h3>Hecho para divertirse</h3>
+          <p>Eventos, metas de farmeo, rankings y un mundo vivo. La idea es simple: que la pases bien.</p>
+        </article>
+      </div>
+
+      <div class="banner-note">
+        <span class="pill">Sin pay-to-win</span>
+        <p>Todo lo importante se consigue jugando. Los tokens de la tienda se obtienen dentro del juego. No vendemos oro, equipo ni ventajas por dinero real.</p>
+      </div>
+    </section>
+
+    <!-- CREAR CUENTA -->
+    <section id="registro" class="panel" data-panel="registro">
+      <div class="section-head">
+        <p class="eyebrow">Tu aventura empieza acá</p>
+        <h2>Crear cuenta</h2>
+        <p class="muted">El registro se hace en la web oficial de WOWNDIOCA. Es rápido y gratis.</p>
+      </div>
+      <div class="grid two">
+        <div class="card card-strong">
+          <h3>Registro oficial</h3>
+          <p>Hacé clic en el botón para abrir la página de registro (la misma que usa el launcher).</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://wotlk.mundioca.com/#nav-register" target="_blank" rel="noopener">Ir a crear cuenta</a>
+            <a class="btn btn-ghost" href="https://wotlk.mundioca.com/" target="_blank" rel="noopener">Abrir web del reino</a>
+          </div>
+          <p class="muted small mt">Consejo: usá un usuario y contraseña que no uses en otros sitios.</p>
+        </div>
+        <div class="card">
+          <h3>¿Ya tenés cuenta?</h3>
+          <p>Descargá el juego, iniciá sesión con tu usuario y contraseña y entrá a <strong>Rise of AnuviZ</strong>.</p>
+          <ol class="steps">
+            <li>Creá tu cuenta.</li>
+            <li>Descargá el launcher.</li>
+            <li>Entrá y jugá.</li>
+          </ol>
+          <a class="text-link" href="#descargar" data-tab="descargar">Ir a Descargar / Cómo jugar →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESCARGAR -->
+    <section id="descargar" class="panel" data-panel="descargar">
+      <div class="section-head">
+        <p class="eyebrow">Entrá al reino</p>
+        <h2>Descargar / Cómo jugar</h2>
+        <p class="muted">La forma recomendada es el <strong>launcher</strong>: descarga, verifica y mantiene tu cliente actualizado solo.</p>
+      </div>
+      <div class="grid two">
+        <div class="card card-strong">
+          <div class="badge-rec">Recomendado</div>
+          <h3>Opción A — Launcher (automático)</h3>
+          <p>Descargá el launcher, ejecutalo y él se encarga de bajar/verificar el cliente y mantenerlo al día.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://drive.google.com/file/d/1xiKhSbX1BZWINmm3CFBQbNt63bkZnahc/view?usp=sharing" target="_blank" rel="noopener">Descargar launcher</a>
+          </div>
+          <ul class="checklist">
+            <li>Actualiza solo cuando hay parches nuevos.</li>
+            <li>Configura el <em>realmlist</em> automáticamente.</li>
+            <li>Botón de registro y Discord integrados.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Opción B — Descarga directa (cliente completo)</h3>
+          <p>Si preferís bajar el cliente completo de una, usá este enlace. Después asegurate de tener el <em>realmlist</em> correcto.</p>
+          <div class="actions">
+            <a class="btn btn-ghost" href="https://drive.google.com/file/d/1L957WaEcb8s2B1NZJfMa8r00fuhq253n/view?usp=sharing" target="_blank" rel="noopener">Descarga directa (cliente)</a>
+          </div>
+          <p class="muted small mt">La descarga directa no se auto-actualiza: cuando haya parches, te conviene usar el launcher.</p>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <h3>Cómo conectarte (paso a paso)</h3>
+        <ol class="steps steps-wide">
+          <li><strong>Creá tu cuenta</strong> en la pestaña <a href="#registro" data-tab="registro" class="text-link">Crear cuenta</a>.</li>
+          <li><strong>Descargá</strong> el launcher (o el cliente directo) y dejalo en una carpeta, por ejemplo <code>C:\WOWNDIOKA</code>.</li>
+          <li><strong>Ejecutá el launcher</strong> y esperá a que verifique/descargue los archivos.</li>
+          <li><strong>Abrí el juego</strong> con el botón <em>Jugar</em>, poné tu usuario y contraseña y entrá.</li>
+        </ol>
+        <div class="realmlist-box">
+          <div>
+            <span class="label">Realmlist (solo si usás descarga directa)</span>
+            <p class="muted small">Archivo <code>Data/esES/realmlist.wtf</code> (o <code>Data/enUS/realmlist.wtf</code>) con este contenido:</p>
+          </div>
+          <div class="copy-row">
+            <pre id="realmlistText">set realmlist 181.122.183.191</pre>
+            <button class="btn btn-ghost btn-small" id="copyRealmlist" type="button">Copiar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONLINE -->
+    <section id="online" class="panel" data-panel="online">
+      <div class="section-head row-between">
+        <div>
+          <p class="eyebrow">El reino en vivo</p>
+          <h2>Quién está conectado</h2>
+          <p class="muted">Jugadores en línea en <strong>Rise of AnuviZ</strong>.</p>
+        </div>
+        <button class="btn btn-ghost btn-small" id="refreshOnline" type="button">Actualizar</button>
+      </div>
+      <div class="grid three">
+        <div class="card stat-card"><span class="stat-k">Estado</span><span class="stat-v" id="realmStatus">Consultando…</span></div>
+        <div class="card stat-card"><span class="stat-k">Jugadores en línea</span><span class="stat-v" id="onlineCount">—</span></div>
+        <div class="card stat-card"><span class="stat-k">Última actualización</span><span class="stat-v small" id="onlineUpdated">—</span></div>
+      </div>
+      <div class="card mt">
+        <div class="table-wrap">
+          <table class="table" id="onlineTable">
+            <thead><tr><th>Personaje</th><th>Nivel</th><th>Raza</th><th>Clase</th><th>Zona</th></tr></thead>
+            <tbody id="onlineBody">
+              <tr><td colspan="5" class="empty">Cargando jugadores…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted small mt" id="onlineNote">Los datos se leen del estado público del reino. Si no aparecen, el reino puede estar reiniciándose o el listado público todavía no está habilitado.</p>
+      </div>
+    </section>
+
+    <!-- RANKINGS -->
+    <section id="rankings" class="panel" data-panel="rankings">
+      <div class="section-head">
+        <p class="eyebrow">La gloria de AnuviZ</p>
+        <h2>Rankings</h2>
+        <p class="muted">Los mejores del reino en leveo, riqueza y combate.</p>
+      </div>
+      <div class="tabs-inner" role="tablist" aria-label="Tipo de ranking">
+        <button class="tab-btn active" data-rank="level" role="tab" aria-selected="true">Nivel</button>
+        <button class="tab-btn" data-rank="gold" role="tab" aria-selected="false">Oro</button>
+        <button class="tab-btn" data-rank="pvp" role="tab" aria-selected="false">PvP</button>
+        <button class="tab-btn" data-rank="pve" role="tab" aria-selected="false">PvE</button>
+      </div>
+      <div class="card">
+        <div class="table-wrap">
+          <table class="table">
+            <thead id="rankHead">
+              <tr><th>#</th><th>Personaje</th><th>Nivel</th><th>Clase</th><th>Raza</th></tr>
+            </thead>
+            <tbody id="rankBody">
+              <tr><td colspan="5" class="empty">Cargando ranking…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted small mt" id="rankNote">Ranking en preparación. Se actualiza con los datos públicos del reino.</p>
+      </div>
+    </section>
+
+    <!-- ADDONS -->
+    <section id="addons" class="panel" data-panel="addons">
+      <div class="section-head">
+        <p class="eyebrow">Mejorá tu experiencia</p>
+        <h2>Addons</h2>
+        <p class="muted">Addons recomendados para WotLK 3.3.5. Descarga directa desde el repositorio de la comunidad.</p>
+      </div>
+      <div class="card card-strong">
+        <h3>Cómo instalar un addon (rápido)</h3>
+        <ol class="steps steps-wide">
+          <li><strong>Descargá</strong> el addon (botón <em>Descargar</em>).</li>
+          <li><strong>Descomprimí</strong> el <code>.zip</code> (clic derecho → Extraer todo).</li>
+          <li><strong>Copiá la carpeta del addon</strong> dentro de <code>Interface\AddOns</code> en tu carpeta del juego.
+            <div class="path-example">Ejemplo: <code>C:\WOWNDIOKA\Interface\AddOns\NombreDelAddon</code></div>
+          </li>
+          <li><strong>Reiniciá el juego</strong>. En la pantalla de personajes, botón <em>AddOns</em> (abajo a la izquierda), activalos (marcá “Cargar addons desactualizados”).</li>
+        </ol>
+        <p class="muted small mt">Importante: la carpeta del addon debe contener su archivo <code>.toc</code>. Si queda doble carpeta (ej. <code>AddOns\Addon\Addon</code>), subí un nivel.</p>
+      </div>
+
+      <div class="addons-toolbar mt">
+        <input id="addonSearch" class="search" type="search" placeholder="Buscar addon…" aria-label="Buscar addon">
+        <span class="muted small" id="addonCount"></span>
+      </div>
+      <div class="grid addons-grid" id="addonsGrid">
+        <!-- se llena por JS -->
+      </div>
+      <p class="muted small mt">Fuente / lista completa: <a class="text-link" href="https://github.com/ornfelt/wow_addons/tree/master/wotlk/Addons" target="_blank" rel="noopener">ornfelt/wow_addons (WotLK 3.3.5)</a>. Descarga directa por addon arriba. Créditos a sus autores originales.</p>
+    </section>
+
+    <!-- OTROS JUEGOS -->
+    <section id="otros" class="panel" data-panel="otros">
+      <div class="section-head">
+        <p class="eyebrow">Más de la comunidad Mundioca</p>
+        <h2>Otros juegos</h2>
+        <p class="muted">¿Querés probar algo distinto? Estos son otros proyectos de la comunidad.</p>
+      </div>
+      <div class="grid two">
+        <a class="card card-link" href="https://s6.mundioca.com/info" target="_blank" rel="noopener">
+          <div class="card-icon">🌐</div>
+          <h3>Mundioca Season 6</h3>
+          <p>Info y acceso a la Season 6 de Mundioca.</p>
+          <span class="text-link">Abrir s6.mundioca.com →</span>
+        </a>
+        <a class="card card-link" href="https://slow.mundioca.com/" target="_blank" rel="noopener">
+          <div class="card-icon">🐢</div>
+          <h3>Mundioca Slow</h3>
+          <p>La experiencia slow de Mundioca, para disfrutar con calma.</p>
+          <span class="text-link">Abrir slow.mundioca.com →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">WOWNDIOKA <span class="muted">· Rise of AnuviZ</span></div>
+        <p class="muted small">Servidor privado Wrath of the Lich King 3.3.5. Proyecto de fans, sin fines de lucro. No afiliado a Blizzard Entertainment.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wotlk.mundioca.com/" target="_blank" rel="noopener">Web</a>
+        <a href="https://discord.gg/mQQAvdsE37" target="_blank" rel="noopener">Discord</a>
+        <a href="https://s6.mundioca.com/info" target="_blank" rel="noopener">Mundioca S6</a>
+        <a href="https://slow.mundioca.com/" target="_blank" rel="noopener">Mundioca Slow</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
